@@ -1,0 +1,45 @@
+body {
+margin: 0;
+padding: 0;
+background: #0f0f0f;
+color: #ffffff;
+font-family: 'Arial', sans-serif;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+}
+
+.container {
+text-align: center;
+max-width: 600px;
+}
+
+h1 {
+font-size: 2.8rem;
+font-weight: 700;
+margin-bottom: 10px;
+}
+
+.subtitle {
+font-size: 1.1rem;
+opacity: 0.85;
+margin-bottom: 40px;
+}
+
+.start-btn {
+background: #4a8cff;
+border: none;
+padding: 15px 30px;
+font-size: 1.2rem;
+font-weight: 600;
+border-radius: 10px;
+cursor: pointer;
+color: white;
+transition: 0.2s ease;
+}
+
+.start-btn:hover {
+background: #3a6ed6;
+transform: scale(1.05);
+}
